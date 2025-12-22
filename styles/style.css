@@ -1,0 +1,148 @@
+*{
+  padding:0;
+  margin:0;
+}
+body{
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style:normal;
+}
+a{
+  text-decoration:none;
+  color:black;
+  transition:all 0.3s ease;
+}
+a:hover{
+  color:chocolate;
+  text-decoration:underline;
+  text-underline-offset:10px;
+  text-decoration-color:chocolate;
+}
+
+
+.navbar
+{
+  display:flex;
+  align-items:center;
+  height:70px;
+ 
+  padding:0px 100px;
+}
+.logo
+{
+  width:40%;
+  font-size:30px;
+  font-weight:600;
+  color:chocolate
+}
+.menu-bar
+{
+  width:60%;
+   list-style-type:none;
+   display:flex;
+   justify-content:space-around;
+}
+.menu-bar li{
+  font-size:20px;
+}
+
+.navbar-menu{
+  display:none
+}
+
+
+
+
+#menu-toggle {
+  display: none;
+}
+
+
+.navbar-menu .menu-bar {
+  display: none;
+  position: fixed;
+  top: 70px;
+  right: 20px;
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  gap: 12px;
+  box-shadow: rgba(0,0,0,0.25) 0px 5px 15px;
+}
+
+
+#menu-toggle:checked ~ .menu-bar {
+  display: flex;
+  flex-direction: column;
+}
+
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  background-color: #fafafa;
+}
+
+
+
+@media(max-width:1024px)
+{
+   .navbar{
+    display:none;
+   }
+   .navbar-menu{
+    display:flex;
+   
+    }
+    .hamburger{
+      background-color:white;
+      box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+       position:fixed;
+       right:30px;
+       top:20px
+
+
+    }
+    .hamburger i{
+       font-size:35px; 
+       padding:4px;
+    }
+
+    .navbar-menu .logo{
+      margin-top:20px;
+      padding-left:30px;
+    }
+    .navbar-menu .menu-bar{
+      flex-direction:column;
+      background-color:chocolate;
+      position:fixed;
+      right:0;
+      top:70px;
+      padding:10x;
+      gap:10px;
+      border-radius:5px;
+    }
+     .navbar-menu .menu-bar{
+      margin-right:0px;
+      background-color:transparent;
+     }
+
+    .navbar-menu .menu-bar li{
+     background-color:grey ;
+     border-radius:5px;
+     padding:5px;
+     font-weight:600;
+    }
+}
+@media(max-width:667px)
+{
+  .logo{
+
+    text-wrap:nowrap;
+  }
+  .navbar-menu .logo{
+      margin-top:25px;
+      padding-left:10px;
+      font-size:25px;
+    }
+}
