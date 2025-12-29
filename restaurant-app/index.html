@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Zemoso Restaurant Billing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+ 
+  <div class="tables">
+    <h3 class="section-title">Tables</h3>
+    <input type="search" id="tableSearch" placeholder="Search table" />
+    <div id="tableList"></div>
+  </div>
+
+
+  <div class="menu">
+    <h3 class="section-title">Menu</h3>
+
+    <select id="categoryFilter">
+      <option value="all">All</option>
+      <option value="main">Main Course</option>
+      <option value="starter">Starters</option>
+      <option value="beverage">Beverages</option>
+      <option value="mocktail">Mocktails</option>
+      <option value="dessert">Desserts</option>
+    </select>
+
+    <input type="search" id="menuSearch" placeholder="Search menu" />
+    <div id="menuList"></div>
+  </div>
+
+</div>
+
+
+<div id="orderModal" class="modal">
+  <div class="modal-content">
+    <h2 class="modal-heading">Order Details</h2>
+    <h4 id="orderTableTitle"></h4>
+
+    <div id="orderDetails"></div>
+
+    <div class="modal-actions">
+      <button onclick="openInvoice()">Generate Bill</button>
+      <button class="secondary" onclick="closeOrderModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+
+<div id="invoiceModal" class="modal">
+  <div class="modal-content invoice">
+    <h2 class="modal-heading">Zemoso Restaurant</h2>
+    <h4 id="invoiceTableTitle"></h4>
+
+    <div class="invoice-header">
+      <span>S.No</span>
+      <span>Item</span>
+      <span>Qty</span>
+      <span>Amount</span>
+    </div>
+
+    <div id="invoiceDetails"></div>
+
+    <div class="invoice-total" id="invoiceTotal"></div>
+
+    <div class="modal-actions">
+      <button onclick="closeSession()">Close Session</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
